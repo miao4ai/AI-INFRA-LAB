@@ -13,3 +13,8 @@ reduction
 
 # Build directories
 build/
+
+# Our hand-written Makefiles are real source — re-include them
+# (the repo-root .gitignore ignores all files named "Makefile" for CMake).
+!Makefile
+!**/Makefile
