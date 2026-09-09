@@ -1,0 +1,15 @@
+# Compiled CUDA/C++ artifacts (built on the Jetson, not committed)
+*.o
+*.obj
+*.out
+a.out
+*.exe
+
+# Common extensionless binaries produced by the module Makefiles
+hello
+vector_add
+matrix_mul
+reduction
+
+# Build directories
+build/
