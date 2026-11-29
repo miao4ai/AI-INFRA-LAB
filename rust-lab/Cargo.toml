@@ -1,0 +1,11 @@
+[workspace]
+resolver = "2"
+members = [
+    "01_basics/hello",
+]
+
+[workspace.package]
+edition = "2024"
+
+[profile.release]
+debug = true   # keep symbols for flamegraph / perf

@@ -55,6 +55,18 @@ AI-INFRA-LAB
 ├── WorldLab
 │   JAX Research Playground
 │
+├── cpp-lab
+│   Modern C++ fundamentals → mini inference runtime
+│
+├── cuda-lab
+│   CUDA from first principles (runs on Jetson)
+│
+├── rust-lab
+│   Async Rust → streaming LLM gateway & batching scheduler
+│
+├── distributed-system-lab
+│   Raft / sharding → model parallelism → disaggregated LLM serving
+│
 └── docs
     Learning Notes
 ```

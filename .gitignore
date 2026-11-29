@@ -23,3 +23,6 @@ cpp-lab/start/start
 
 # macOS
 .DS_Store
+
+# Rust
+target/
